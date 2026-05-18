@@ -12,7 +12,7 @@ Target browsers: Chrome, Safari, and Firefox.
 
 2. Create a .env file with your Supabase information.
 
-3. Next create a table called "saved_poses" with the following columns: id, pose_id, pose_name, and created_at.
+3. Next create a table called "saved_poses" with the following columns: id, pose_id, pose_name, pose_url, pose_description, and created_at.
 
 ### How to run
 
