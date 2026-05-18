@@ -1,0 +1,16 @@
+{
+  "name": "yogaflow",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "nodemon -e '*'"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.104.1",
+    "body-parser": "^2.2.2",
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.0"
+  }
+}

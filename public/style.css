@@ -1,0 +1,117 @@
+body {
+    background-color: aliceblue;
+    margin: 0;
+}
+
+header {
+    background-color: teal;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav {
+    background-color: lightcoral;
+    text-align: center;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 10px;
+    padding: 8px 15px;
+}
+
+nav li:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.pagecontent {
+    padding: 20px;
+}
+
+#search {
+    display: block;
+    margin-bottom: 15px;
+}
+
+#myChart {
+    display: block;
+    margin-bottom: 15px;
+}
+
+.posesgrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.posecard {
+    background-color: white;
+    border: 2px solid teal;
+    border-radius: 8px;
+    padding: 15px;
+    width: 200px;
+}
+
+.posecard img {
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+}
+
+.posecard h3 {
+    color: teal;
+    margin: 0 0 5px 0;
+}
+
+.posecard p {
+    color: gray;
+    margin: 0 0 10px 0;
+}
+
+.posecard button {
+    background-color: teal;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.posecard button:hover {
+    background-color: lightcoral;
+}
+
+.swiper {
+    width: 100%;
+    max-width: 600px;
+    height: 500px;
+    margin: 20px 0;
+}
+
+.swiper-slide {
+    background-color: white;
+    border: 2px solid teal;
+    border-radius: 8px;
+    text-align: center;
+    padding: 20px;
+    color: teal;
+}
+
+.swiper-slide img {
+    height: 100px;
+}
